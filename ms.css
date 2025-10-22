@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+.minehede{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+
+
+}
+.link a{
+    text-decoration: none;
+    color: aliceblue;
+    
+}
+ 
+.login button{
+    border: 1px solide  ;
+    background-color: black;
+    color: aliceblue;
+    margin-left: 4px;
+
+}
+.main_section{
+
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    margin: 10px;
+    
+}
+.first{
+    position: relative;
+    width:40%;
+    height:90vh;
+
+}
+.first img{
+    object-fit: cover;
+    position: static;
+}
+.first span{
+ position: absolute;
+border: 1px solid white;
+ border-radius: 5px;
+ z-index: 1;
+
+}
+.A{
+    margin-top:50%;
+    margin-bottom: 50%;
+    margin-left:5px;
+  
+    
+
+}
+.B{
+    margin-top:50%;
+    margin-bottom: 50%;
+    margin-right:5px;
+
+}
+.scend{
+    height: 90vh;
+
+
+
+    
+   
+
+}
+.scend h1{
+color: black;
+font-size: larger;
+
+}
+.scend p{
+    color: black;
+}
+.sizec{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+
+
+    
+    
+}
+.sizec div{
+    width: 70PX;
+    border-radius: 5PX;
+}
+
